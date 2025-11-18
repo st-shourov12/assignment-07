@@ -9,6 +9,15 @@ A modern React application built with Vite, featuring fast refresh and ESLint co
 **GitHub Repository:** [https://github.com/st-shourov12/Assignment-07](https://github.com/st-shourov12/Assignment-07)
 
 ---
+## ✨ Key Features
+
+- **Finding Customer Problem Easily**
+- **Track the status of their Problem**
+- **Concern about the Resolve status**
+
+
+
+---
 
 ## 🛠️ Built With
 
